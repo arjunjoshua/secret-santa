@@ -10,7 +10,7 @@ function App() {
     const handleNameSubmit = () => {
         // Check if the input is empty
         if (name.trim() === '' || name.match(/[^a-zA-Z]/) ) {
-            alert("Don't QA test me. Enter your name.");
+            alert("Please don't QA test the website. Enter your name.");
             return;
         }
 
@@ -46,16 +46,18 @@ function App() {
             <h1 className="tree_bottom">
                 S<span className="tree_bottom_left">e</span>cret Sant<span className="tree_bottom_right">a</span>
             </h1>
-            <div>
-                <input id="ss_name"
-                       className="name_input"
-                       type="text"
-                       placeholder="Enter your name..."
-                       value={name}
-                       onChange={handleInputChange}/>
-            </div>
+            <form className="name_form" onSubmit={(e) => { e.preventDefault(); handleNameSubmit(); }}>
+                <div>
+                    <input id="ss_name"
+                        className="name_input"
+                        type="text"
+                        placeholder="Enter your name..."
+                        value={name}
+                        onChange={handleInputChange}/>
+                </div>
 
-            <button className="name_submit" onClick={handleNameSubmit}>Submit</button>
+                <button className="name_submit" onClick={handleNameSubmit} type="submit">Submit</button>
+            </form>
 
             {/* display the name conditionally */}
             {isNameVisible && <div>
