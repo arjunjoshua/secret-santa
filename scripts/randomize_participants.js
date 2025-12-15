@@ -8,7 +8,7 @@ const families = [
     ["guddi", "shubha", "bavna"], // Family 4
     ["joshi", "muna", "noah", "leah"], // Family 5
     ["vidhya", "michael", "sanjay", "ramani", "shwetha"], // family 6
-    ["suchie", "jiya"], // family 7
+    ["suchie", "jiya", "praveen", "surekha"], // family 7
 ];
 
 // Flatten families into a single list and track family membership
