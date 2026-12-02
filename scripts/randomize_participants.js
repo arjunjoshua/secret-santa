@@ -1,15 +1,9 @@
 import { writeFileSync } from 'fs';
+import { participant_list } from './participants.js';
 
 // Define player names grouped by families
-const families = [
-    ["shashi", "naomi", "karan", "arjun",], // Family 1
-    ["shirin", "nikhita", "nitin", "cara"], // Family 2
-    ["dotty", "shailu", "naina", "ronak"], // Family 3
-    ["guddi", "shubha", "bavna"], // Family 4
-    ["joshi", "muna", "noah", "leah"], // Family 5
-    ["vidhya", "michael", "sanjay", "ramani", "shwetha"], // family 6
-    ["suchie", "jiya", "praveen", "surekha"], // family 7
-];
+// Load families from participants.json (edit names there, not in this file)
+const families = participant_list;
 
 // Flatten families into a single list and track family membership
 let players = [];
