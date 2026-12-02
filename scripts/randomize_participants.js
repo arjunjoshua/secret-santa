@@ -2,13 +2,12 @@ import { writeFileSync } from 'fs';
 
 // Define player names grouped by families
 const families = [
-    ["shashi", "naomi", "karan", "arjun",], // Family 1
+    ["shashi", "naomi", "karan", "arjun", "bavna"], // Family 1
     ["shirin", "nikhita", "nitin", "cara"], // Family 2
-    ["dotty", "shailu", "naina", "ronak"], // Family 3
-    ["guddi", "shubha", "bavna"], // Family 4
-    ["joshi", "muna", "noah", "leah"], // Family 5
-    ["vidhya", "michael", "sanjay", "ramani", "shwetha"], // family 6
-    ["suchie", "jiya", "praveen", "surekha"], // family 7
+    ["dotty", "shailu", "naina", "ronak", "suman"], // Family 3
+    ["guddi", "shubha"], // Family 4
+    ["vidhya", "michael", "sanjay", "ramani", "shwetha"], // family 5
+    ["praveen", "surekha"], // family 6
 ];
 
 // Flatten families into a single list and track family membership
